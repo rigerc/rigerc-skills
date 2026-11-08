@@ -115,6 +115,13 @@
       "content_sha256": "030023ea1394075505ac243ce03af5190d446a84a72cd0efd4fde4ab6a14c167"
     },
     {
+      "id": "rigerc/rigerc-skills/skills/takedawn-mods",
+      "name": "takedawn-mods",
+      "description": "Create, scaffold, validate and debug mods for Takedawn, the unofficial native static-recompilation port of Burnout 3 Takedown (github.com/xenophobentx/takedawn). Covers mod folders (TAKEDAWN_MODS, the default mods folder), mod.toml manifests, replacing disc files such as Tracks/US/C3_V1/static.dat, texture packs (hash-named PNGs, pack.toml), mod-list.toml, the MODS page and \"[MOD]\" log lines. Use this skill whenever the user mentions Takedawn mods, a Burnout 3 mod folder, replacing or retexturing Burnout 3 / Takedawn game files, texture packs or texrep_dump for Burnout 3, or wants a mod.toml, even if they never say \"skill\" or name the doc.",
+      "path": "skills/takedawn-mods",
+      "content_sha256": "5bfba1ec7d8244ecfcfea521c012e2569dd9563772bdf0aeefef14593ab59201"
+    },
+    {
       "id": "rigerc/rigerc-skills/skills/tui-screen-flow-spec",
       "name": "tui-screen-flow-spec",
       "description": "Design or document framework-agnostic terminal experiences fullscreen TUIs and inline (non-fullscreen) CLIs. Generate source-backed UI, state, event, command, data, and validation contracts from existing applications, or plan new TUI screens with full state-machine flows. Present a provisional plan first, interview the user in iterative rounds, obtain plan approval before generating, then validate contracts and create a standalone interactive HTML contract explorer. Store design artifacts under docs/plans/generated/tui at the repository root. Use for fullscreen TUI and inline CLI design, audits, reverse-engineering, contract extraction, and handoffs.",
